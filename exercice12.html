@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Formulaire d'inscription</title>
+</head>
+
+<body>
+
+<h1>Formulaire d'inscription</h1>
+
+<form>
+
+<!-- Informations personnelles -->
+<fieldset>
+<legend>Informations personnelles</legend>
+
+<label for="nom">Nom :</label><br>
+<input type="text" id="nom" name="nom" required><br><br>
+
+<label for="prenom">Prénom :</label><br>
+<input type="text" id="prenom" name="prenom" required><br><br>
+
+<label for="email">Email :</label><br>
+<input type="email" id="email" name="email" required><br><br>
+
+<label for="password">Mot de passe :</label><br>
+<input type="password" id="password" name="password" required><br><br>
+
+<label for="date">Date de naissance :</label><br>
+<input type="date" id="date" name="date" required>
+
+</fieldset>
+
+<br>
+
+<!-- Informations supplémentaires -->
+<fieldset>
+<legend>Informations supplémentaires</legend>
+
+<p>Sexe :</p>
+<input type="radio" id="homme" name="sexe" value="homme" required>
+<label for="homme">Homme</label>
+
+<input type="radio" id="femme" name="sexe" value="femme">
+<label for="femme">Femme</label>
+
+<br><br>
+
+<label for="ville">Ville :</label><br>
+<select id="ville" name="ville" required>
+<option value="">--Choisir une ville--</option>
+<option>Yaoundé</option>
+<option>Douala</option>
+<option>Bafoussam</option>
+<option>Garoua</option>
+<option>Kribi</option>
+</select>
+
+<br><br>
+
+<label for="niveau">Niveau d'études :</label><br>
+<select id="niveau" name="niveau" required>
+<option value="">--Choisir votre niveau--</option>
+<option>Secondaire</option>
+<option>Baccalauréat</option>
+<option>Licence</option>
+<option>Master</option>
+<option>Doctorat</option>
+</select>
+
+</fieldset>
+
+<br>
+
+<!-- Options -->
+<fieldset>
+<legend>Options</legend>
+
+<input type="checkbox" id="newsletter" name="newsletter">
+<label for="newsletter">S'abonner à la newsletter</label>
+
+<br><br>
+
+<input type="checkbox" id="conditions" name="conditions" required>
+<label for="conditions">J'accepte les conditions d'utilisation</label>
+
+</fieldset>
+
+<br>
+
+<!-- Boutons -->
+<input type="submit" value="Envoyer">
+<input type="reset" value="Effacer">
+
+</form>
+
+</body>
+</html>
